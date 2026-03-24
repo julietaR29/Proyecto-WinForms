@@ -1,0 +1,115 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\julie\\Desktop\\Nivel 2\\Trabajo final\\TPFinalNivel2_Rodriguez\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CAD557BF-A2BB-45C9-B392-EF2C020E99B7}|Presentacion\\Presentacion.csproj|c:\\users\\julie\\desktop\\nivel 2\\trabajo final\\tpfinalnivel2_rodriguez\\presentacion\\frmaltaarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CAD557BF-A2BB-45C9-B392-EF2C020E99B7}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\frmaltaarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAD557BF-A2BB-45C9-B392-EF2C020E99B7}|Presentacion\\Presentacion.csproj|C:\\Users\\julie\\Desktop\\Nivel 2\\Trabajo final\\TPFinalNivel2_Rodriguez\\presentacion\\frmaltaarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAD557BF-A2BB-45C9-B392-EF2C020E99B7}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\frmaltaarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAD557BF-A2BB-45C9-B392-EF2C020E99B7}|Presentacion\\Presentacion.csproj|C:\\Users\\julie\\Desktop\\Nivel 2\\Trabajo final\\TPFinalNivel2_Rodriguez\\presentacion\\frmarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CAD557BF-A2BB-45C9-B392-EF2C020E99B7}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\frmarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAD557BF-A2BB-45C9-B392-EF2C020E99B7}|Presentacion\\Presentacion.csproj|C:\\Users\\julie\\Desktop\\Nivel 2\\Trabajo final\\TPFinalNivel2_Rodriguez\\presentacion\\frmarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAD557BF-A2BB-45C9-B392-EF2C020E99B7}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\frmarticulo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4852C64D-9133-4193-AB2D-4542C3D73A88}|Negocio\\Negocio.csproj|C:\\Users\\julie\\Desktop\\Nivel 2\\Trabajo final\\TPFinalNivel2_Rodriguez\\negocio\\articulonegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4852C64D-9133-4193-AB2D-4542C3D73A88}|Negocio\\Negocio.csproj|solutionrelative:negocio\\articulonegocio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CAD557BF-A2BB-45C9-B392-EF2C020E99B7}|Presentacion\\Presentacion.csproj|C:\\Users\\julie\\Desktop\\Nivel 2\\Trabajo final\\TPFinalNivel2_Rodriguez\\presentacion\\utilidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CAD557BF-A2BB-45C9-B392-EF2C020E99B7}|Presentacion\\Presentacion.csproj|solutionrelative:presentacion\\utilidades.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmAltaArticulo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\julie\\Desktop\\Nivel 2\\Trabajo final\\TPFinalNivel2_Rodriguez\\Presentacion\\frmAltaArticulo.cs",
+              "RelativeDocumentMoniker": "Presentacion\\frmAltaArticulo.cs",
+              "ToolTip": "C:\\Users\\julie\\Desktop\\Nivel 2\\Trabajo final\\TPFinalNivel2_Rodriguez\\Presentacion\\frmAltaArticulo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\frmAltaArticulo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T13:52:33.588Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmArticulo.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\julie\\Desktop\\Nivel 2\\Trabajo final\\TPFinalNivel2_Rodriguez\\Presentacion\\frmArticulo.cs",
+              "RelativeDocumentMoniker": "Presentacion\\frmArticulo.cs",
+              "ToolTip": "C:\\Users\\julie\\Desktop\\Nivel 2\\Trabajo final\\TPFinalNivel2_Rodriguez\\Presentacion\\frmArticulo.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Presentacion\\frmArticulo.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T13:06:11.95Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmAltaArticulo.cs",
+              "DocumentMoniker": "C:\\Users\\julie\\Desktop\\Nivel 2\\Trabajo final\\TPFinalNivel2_Rodriguez\\Presentacion\\frmAltaArticulo.cs",
+              "RelativeDocumentMoniker": "Presentacion\\frmAltaArticulo.cs",
+              "ToolTip": "C:\\Users\\julie\\Desktop\\Nivel 2\\Trabajo final\\TPFinalNivel2_Rodriguez\\Presentacion\\frmAltaArticulo.cs",
+              "RelativeToolTip": "Presentacion\\frmAltaArticulo.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAAAF8AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T13:55:52.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ArticuloNegocio.cs",
+              "DocumentMoniker": "C:\\Users\\julie\\Desktop\\Nivel 2\\Trabajo final\\TPFinalNivel2_Rodriguez\\Negocio\\ArticuloNegocio.cs",
+              "RelativeDocumentMoniker": "Negocio\\ArticuloNegocio.cs",
+              "ToolTip": "C:\\Users\\julie\\Desktop\\Nivel 2\\Trabajo final\\TPFinalNivel2_Rodriguez\\Negocio\\ArticuloNegocio.cs",
+              "RelativeToolTip": "Negocio\\ArticuloNegocio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANEAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T13:38:47.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmArticulo.cs",
+              "DocumentMoniker": "C:\\Users\\julie\\Desktop\\Nivel 2\\Trabajo final\\TPFinalNivel2_Rodriguez\\Presentacion\\frmArticulo.cs",
+              "RelativeDocumentMoniker": "Presentacion\\frmArticulo.cs",
+              "ToolTip": "C:\\Users\\julie\\Desktop\\Nivel 2\\Trabajo final\\TPFinalNivel2_Rodriguez\\Presentacion\\frmArticulo.cs",
+              "RelativeToolTip": "Presentacion\\frmArticulo.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAmwEMAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T13:38:28.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Utilidades.cs",
+              "DocumentMoniker": "C:\\Users\\julie\\Desktop\\Nivel 2\\Trabajo final\\TPFinalNivel2_Rodriguez\\Presentacion\\Utilidades.cs",
+              "RelativeDocumentMoniker": "Presentacion\\Utilidades.cs",
+              "ToolTip": "C:\\Users\\julie\\Desktop\\Nivel 2\\Trabajo final\\TPFinalNivel2_Rodriguez\\Presentacion\\Utilidades.cs",
+              "RelativeToolTip": "Presentacion\\Utilidades.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAIwAwAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T13:57:28.145Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
