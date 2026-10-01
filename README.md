@@ -1,39 +1,32 @@
-# 🖥️ Proyecto WinForms - Aplicación en C#
+# 🖥️ Gestión de Artículos — C# .NET + SQL Server + WinForms
 
-Aplicación de escritorio desarrollada en C# utilizando Windows Forms, como trabajo final de la materia Programación.
+Aplicación de escritorio para ABM de artículos, marcas y categorías de un comercio, con filtros, validaciones y persistencia en SQL Server.
 
-## 📌 Descripción
+## Funcionalidades
+- ABM de artículos, marcas y categorías
+- Filtros por marca / categoría / texto
+- Validaciones y manejo de errores
+- Acceso a datos con ADO.NET
+- Arquitectura en capas: Presentación / Negocio / Dominio
 
-Este proyecto consiste en una aplicación con interfaz gráfica que permite al usuario interactuar mediante distintos formularios.
+## 🛠️ Tecnologías
+C# · .NET · WinForms · SQL Server · ADO.NET · Visual Studio
 
-Incluye:
-- Navegación entre ventanas
-- Interacción con botones y controles
-- Lógica implementada en C#
-- Separación entre diseño y funcionalidad
-
-## 🛠️ Tecnologías utilizadas
-
-- C#
-- Windows Forms
-- Visual Studio
-
-## 📂 Estructura del proyecto
-
-- `.sln` → solución principal
-- Archivos `.cs` → lógica de la aplicación
-- Archivos `.Designer.cs` → diseño de formularios
-- Archivos `.resx` → recursos visuales
+## 📂 Estructura
+- `Presentacion/` → formularios WinForms
+- `Negocio/` → reglas y acceso a datos
+- `dominio/` / `Articulo/` → entidades
+- `TPFinalNivel2_Rodriguez.slnx` → solución
 
 ## ▶️ Cómo ejecutar
+1. Restaurar la base en SQL Server
+2. Ajustar la connection string en la capa Negocio
+3. Abrir `TPFinalNivel2_Rodriguez.slnx` en **Visual Studio** (no VS Code)
+4. F5 para correr
 
-1. Abrir el archivo `.sln` en Visual Studio
-2. Ejecutar el proyecto (F5 o botón "Start")
+## 👩‍💻 Autora
+Julieta Rodriguez — UTN FRGP
+- GitHub: https://github.com/julietaR29
+- LinkedIn: https://www.linkedin.com/in/julieta-rodriguez0811/
 
-## 👩‍💻 Autor
-
-- Julieta
-
-## 📎 Nota
-
-Este proyecto fue desarrollado como trabajo académico y luego adaptado para ser presentado en GitHub como parte de mi portfolio.
+---
