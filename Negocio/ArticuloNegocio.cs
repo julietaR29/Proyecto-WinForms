@@ -191,7 +191,7 @@ namespace Negocio
                             consulta += "C.Descripcion like '" + filtro + "%' ";
                             break;
                         case "Termina con":
-                            consulta += "C.Descripcion '%" + filtro + "'";
+                            consulta += "C.Descripcion like '%" + filtro + "'";
                             break;
                         default:
                             consulta += "C.Descripcion like '%" + filtro + "%'";

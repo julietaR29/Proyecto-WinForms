@@ -82,7 +82,9 @@ namespace Presentacion
                 //if para guardar imagen
                 if(archivo != null && !(txtImagen.Text.ToUpper().Contains("HTTP")))
                 {
-                    File.Copy(archivo.FileName, ConfigurationManager.AppSettings["images-folder"] + archivo.SafeFileName);
+                    string carpetaImagenes = ConfigurationManager.AppSettings["images-folder"];
+                    Directory.CreateDirectory(carpetaImagenes);
+                    File.Copy(archivo.FileName, Path.Combine(carpetaImagenes, archivo.SafeFileName), true);
                 }
                 Close();
             }
