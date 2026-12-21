@@ -10,23 +10,27 @@ Aplicación de escritorio para ABM de artículos, marcas y categorías de un com
 - Arquitectura en capas: Presentación / Negocio / Dominio
 
 ## 🛠️ Tecnologías
-C# · .NET · WinForms · SQL Server · ADO.NET · Visual Studio
+C# · .NET Framework 4.8 · WinForms · SQL Server · ADO.NET · Visual Studio
 
 ## 📂 Estructura
-- `Presentacion/` → formularios WinForms
-- `Negocio/` → reglas y acceso a datos
-- `dominio/` / `Articulo/` → entidades
-- `TPFinalNivel2_Rodriguez.slnx` → solución
+- `Presentacion/` → formularios WinForms (capa de presentación)
+- `Negocio/` → reglas de negocio y acceso a datos con ADO.NET
+- `dominio/` → entidades (`Articulo`, `Marca`, `Categoria`)
+- `database/CATALOGO_DB.sql` → script de la base de datos con datos de ejemplo
+- `GestionArticulos.slnx` → solución
 
 ## ▶️ Cómo ejecutar
-1. Restaurar la base en SQL Server
-2. Ajustar la connection string en la capa Negocio
-3. Abrir `TPFinalNivel2_Rodriguez.slnx` en **Visual Studio** (no VS Code)
-4. F5 para correr
+
+1. **Crear la base de datos**: ejecutar `database/CATALOGO_DB.sql` en SSMS, o por consola:
+   ```
+   sqlcmd -S localhost\SQLEXPRESS -i database\CATALOGO_DB.sql
+   ```
+2. **Revisar la connection string** en `Presentacion/App.config` si tu instancia de SQL Server no es `localhost\SQLEXPRESS`.
+3. Abrir `GestionArticulos.slnx` en **Visual Studio** (no VS Code) y presionar **F5**.
+
+> La carpeta de imágenes (`C:\articulosApp\`) se crea automáticamente la primera vez que se carga un artículo con imagen local.
 
 ## 👩‍💻 Autora
 Julieta Rodriguez — UTN FRGP
 - GitHub: https://github.com/julietaR29
 - LinkedIn: https://www.linkedin.com/in/julieta-rodriguez0811/
-
----
