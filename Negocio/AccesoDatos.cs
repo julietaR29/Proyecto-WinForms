@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Configuration;
 using System.Data.SqlClient;
 using System.Linq;
 using System.Text;
@@ -20,7 +21,8 @@ namespace Negocio
 
         public AccesoDatos()
         {
-            conexion = new SqlConnection("server=localhost\\SQLEXPRESS; database=CATALOGO_DB;integrated security=true");
+            string cadenaConexion = ConfigurationManager.ConnectionStrings["CatalogoDB"].ConnectionString;
+            conexion = new SqlConnection(cadenaConexion);
             comando = new SqlCommand();
         }
 
