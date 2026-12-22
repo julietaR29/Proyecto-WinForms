@@ -55,8 +55,18 @@ namespace Presentacion
 
         private void btnAceptar_Click(object sender, EventArgs e)
         {
+            List<string> faltan = new List<string>();
+            if (string.IsNullOrWhiteSpace(txtCodigo.Text)) faltan.Add("Código");
+            if (string.IsNullOrWhiteSpace(txtNombre.Text)) faltan.Add("Nombre");
+            if (!decimal.TryParse(txtPrecio.Text, out decimal precio)) faltan.Add("Precio");
+
+            if (faltan.Count > 0)
+            {
+                MessageBox.Show("Completá: " + string.Join(", ", faltan), "Campos incompletos", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
             ArticuloNegocio negocio = new ArticuloNegocio();
-            try 
+            try
             {
                 if (articulo == null)
                     articulo = new Articulo();
@@ -67,9 +77,22 @@ namespace Presentacion
                 articulo.Marca = (Marca)cboMarca.SelectedItem;
                 articulo.Categoria = (Categoria)cboCategoria.SelectedItem;
                 articulo.Imagen = txtImagen.Text;
-                articulo.Precio = decimal.Parse(txtPrecio.Text);
+                articulo.Precio = precio;
 
-                if(articulo.Id != 0)
+                // La imagen local se copia a la carpeta de la app ANTES de guardar,
+                // y en la BD se guarda la ruta de la COPIA
+                if (archivo != null && !(txtImagen.Text.ToUpper().Contains("HTTP")))
+                {
+                    string carpetaImagenes = Path.Combine(
+                        Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
+                        ConfigurationManager.AppSettings["images-folder"]);
+                    Directory.CreateDirectory(carpetaImagenes);
+                    string destino = Path.Combine(carpetaImagenes, archivo.SafeFileName);
+                    File.Copy(archivo.FileName, destino, true);
+                    articulo.Imagen = destino;
+                }
+
+                if (articulo.Id != 0)
                 {
                     negocio.modificar(articulo);
                     MessageBox.Show("Modificado exitosamente");
@@ -78,13 +101,6 @@ namespace Presentacion
                 {
                     negocio.agregar(articulo);
                     MessageBox.Show("Creado exitosamente");
-                }
-                //if para guardar imagen
-                if(archivo != null && !(txtImagen.Text.ToUpper().Contains("HTTP")))
-                {
-                    string carpetaImagenes = ConfigurationManager.AppSettings["images-folder"];
-                    Directory.CreateDirectory(carpetaImagenes);
-                    File.Copy(archivo.FileName, Path.Combine(carpetaImagenes, archivo.SafeFileName), true);
                 }
                 Close();
             }

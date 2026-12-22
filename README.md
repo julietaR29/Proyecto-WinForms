@@ -45,7 +45,7 @@ C# · .NET Framework 4.8 · WinForms · SQL Server · ADO.NET · Visual Studio
 2. **Revisar la connection string** en `Presentacion/App.config` si tu instancia de SQL Server no es `localhost\SQLEXPRESS`.
 3. Abrir `GestionArticulos.slnx` en **Visual Studio** (no VS Code) y presionar **F5**.
 
-> La carpeta de imágenes (`C:\articulosApp\`) se crea automáticamente la primera vez que se carga un artículo con imagen local.
+> > La carpeta de imágenes se crea automáticamente en `%APPDATA%\GestionArticulos\imagenes` la primera vez que se carga un artículo con imagen local.
 
 ## 👩‍💻 Autora
 Julieta Rodriguez — UTN FRGP
