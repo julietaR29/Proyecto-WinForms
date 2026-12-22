@@ -31,10 +31,9 @@ C# · .NET Framework 4.8 · WinForms · SQL Server · ADO.NET · Visual Studio
 
 ## 📂 Estructura
 - `Presentacion/` → formularios WinForms (capa de presentación)
-- `Negocio/` → reglas de negocio y acceso a datos con ADO.NET
+- `Negocio/` → reglas de negocio (capa de negocio)
+- `Datos/` → acceso a datos con ADO.NET (capa de datos)
 - `dominio/` → entidades (`Articulo`, `Marca`, `Categoria`)
-- `database/CATALOGO_DB.sql` → script de la base de datos con datos de ejemplo
-- `GestionArticulos.slnx` → solución
 
 ## ▶️ Cómo ejecutar
 
