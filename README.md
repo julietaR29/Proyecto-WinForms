@@ -2,6 +2,23 @@
 
 Aplicación de escritorio para ABM de artículos, marcas y categorías de un comercio, con filtros, validaciones y persistencia en SQL Server.
 
+## 📸 Capturas
+
+**Pantalla principal** con los artículos cargados:
+
+![Pantalla principal](docs/01-grilla.png)
+
+**Búsqueda** por nombre:
+
+![Búsqueda con resultados](docs/02-busqueda.png)
+
+**Alta de artículo:**
+
+![Formulario de alta](docs/03-alta.png)
+
+**Validación** al intentar modificar sin seleccionar una fila:
+
+![Guardia de selección](docs/04-guardia.png)
 ## Funcionalidades
 - ABM de artículos, marcas y categorías
 - Filtros por marca / categoría / texto
