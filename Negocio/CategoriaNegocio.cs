@@ -29,9 +29,9 @@ namespace Negocio
                 }
                 return listaCategoria;
             }
-            catch(Exception ex)
+            catch(Exception)
             {
-                throw ex;
+                throw;
             }
             finally
             {

@@ -45,9 +45,9 @@ namespace Negocio
                 }
                 return listaArticulo;
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                throw ex;
+                throw;
             }
             finally
             {
@@ -71,9 +71,9 @@ namespace Negocio
                 datos.ejecutarAccion();
 
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                throw ex;
+                throw;
             }
             finally
             {
@@ -99,9 +99,9 @@ namespace Negocio
                 datos.setearParametro("@id", articulo.Id);
                 datos.ejecutarAccion();
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                throw ex;
+                throw;
             }
             finally
             {
@@ -121,9 +121,9 @@ namespace Negocio
                 datos.ejecutarAccion();
 
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                throw ex;
+                throw;
             }
             finally
             {
@@ -137,19 +137,20 @@ namespace Negocio
             AccesoDatos datos = new AccesoDatos();
             try
             {
+                string valorFiltro = filtro;
                 string consulta = "Select A.Id, A.Codigo, A.Nombre, A.Descripcion, A.Precio, A.ImagenUrl, M.Descripcion as Marca, C.Descripcion as Categoria, A.IdMarca, A.IdCategoria From ARTICULOS A, MARCAS M, CATEGORIAS C Where A.IdMarca = M.Id And A.IdCategoria = C.Id And ";
                 if (campo == "Precio")
                 {
                     switch (criterio)
                     {
                         case "Mayor a":
-                            consulta += "A.Precio > " + filtro ;
+                            consulta += "A.Precio > @filtro";
                             break;
                         case "Menor a":
-                            consulta += "A.Precio < " + filtro ;
+                            consulta += "A.Precio < @filtro";
                             break;
-                        default:
-                            consulta += "A.Precio = " + filtro ;
+                        default:  
+                            consulta += "A.Precio = @filtro";
                             break;
                     }
                 }
@@ -158,13 +159,16 @@ namespace Negocio
                     switch (criterio)
                     {
                         case "Comienza con":
-                            consulta += "A.Nombre like '" + filtro + "%' ";
+                            consulta += "A.Nombre like @filtro";
+                            valorFiltro = filtro + "%";
                             break;
                         case "Termina con":
-                            consulta += "A.Nombre like '%" + filtro + "'";
+                            consulta += "A.Nombre like @filtro";
+                            valorFiltro = "%" + filtro;
                             break;
                         default:
-                            consulta += "A.Nombre like '%" + filtro + "%'";
+                            consulta += "A.Nombre like @filtro";
+                            valorFiltro = "%" + filtro + "%";
                             break;
                     }
                 }
@@ -173,13 +177,16 @@ namespace Negocio
                     switch (criterio)
                     {
                         case "Comienza con":
-                            consulta += "M.Descripcion like '" + filtro + "%' ";
+                            consulta += "M.Descripcion like @filtro";
+                            valorFiltro = filtro + "%";
                             break;
                         case "Termina con":
-                            consulta += "M.Descripcion like '%" + filtro + "'";
+                            consulta += "M.Descripcion like @filtro";
+                            valorFiltro = "%" + filtro;
                             break;
                         default:
-                            consulta += "M.Descripcion like '%" + filtro + "%'";
+                            consulta += "M.Descripcion like @filtro";
+                            valorFiltro = "%" + filtro + "%";
                             break;
                     }
                 }
@@ -188,18 +195,22 @@ namespace Negocio
                     switch (criterio)
                     {
                         case "Comienza con":
-                            consulta += "C.Descripcion like '" + filtro + "%' ";
+                            consulta += "C.Descripcion like @filtro";
+                            valorFiltro = filtro + "%";
                             break;
                         case "Termina con":
-                            consulta += "C.Descripcion like '%" + filtro + "'";
+                            consulta += "C.Descripcion like @filtro";
+                            valorFiltro = "%" + filtro;
                             break;
                         default:
-                            consulta += "C.Descripcion like '%" + filtro + "%'";
+                            consulta += "C.Descripcion like @filtro";
+                            valorFiltro = "%" + filtro + "%";
                             break;
                     }
                 }
 
                 datos.setearConsulta(consulta);
+                datos.setearParametro("@filtro", valorFiltro);
                 datos.ejecutarLectura();
                 while (datos.Lector.Read())
                 {
@@ -224,9 +235,13 @@ namespace Negocio
 
                 return lista;
             }
-            catch (Exception ex)
+            catch (Exception)
             {
-                throw ex;
+                throw;
+            }
+            finally
+            {
+                datos.cerrarConexion();
             }
         }
     }

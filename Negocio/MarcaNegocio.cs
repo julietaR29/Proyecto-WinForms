@@ -32,9 +32,9 @@ namespace Negocio
                 return listaMarca;
 
             }
-            catch(Exception ex)
+            catch(Exception)
             {
-                throw ex;
+                throw;
             }
             finally
             {

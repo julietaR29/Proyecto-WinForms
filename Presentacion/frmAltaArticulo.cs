@@ -88,12 +88,13 @@ namespace Presentacion
                 }
                 Close();
             }
-            catch(Exception ex)
+            catch (Exception ex)
             {
-                MessageBox.Show(ex.ToString());
+                File.AppendAllText("errores.log", DateTime.Now + Environment.NewLine + ex + Environment.NewLine + Environment.NewLine);
+                MessageBox.Show("No se pudo guardar el articulo.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
-            
-         }
+
+        }
 
         private void frmAltaArticulo_Load(object sender, EventArgs e)
         {
@@ -122,7 +123,8 @@ namespace Presentacion
             }
             catch (Exception ex)
             {
-                MessageBox.Show(ex.ToString());
+                File.AppendAllText("errores.log", DateTime.Now + Environment.NewLine + ex + Environment.NewLine + Environment.NewLine);
+                MessageBox.Show("No se pudo cargar el formulario.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 

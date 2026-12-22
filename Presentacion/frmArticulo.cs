@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.IO;
 using dominio;
 using Negocio;
 
@@ -56,10 +57,14 @@ namespace Presentacion
                 }
 
             }
+            
+            
             catch (Exception ex)
             {
-                MessageBox.Show(ex.ToString());
+                File.AppendAllText("errores.log", DateTime.Now + Environment.NewLine + ex + Environment.NewLine + Environment.NewLine);
+                MessageBox.Show("No se pudieron cargar los artículos.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
+        
         }
         private void ocultarColumnas()
         {
@@ -81,7 +86,13 @@ namespace Presentacion
 
         private void btnModificar_Click(object sender, EventArgs e)
         {
-                Articulo seleccionado = (Articulo)dgvArticulos.CurrentRow.DataBoundItem;
+
+            if (dgvArticulos.CurrentRow == null)
+            {
+                MessageBox.Show("Seleccioná un artículo de la lista");
+                return;
+            }
+            Articulo seleccionado = (Articulo)dgvArticulos.CurrentRow.DataBoundItem;
 
                 frmAltaArticulo modificar = new frmAltaArticulo(seleccionado);
                 modificar.ShowDialog();
@@ -139,7 +150,8 @@ namespace Presentacion
             }
             catch (Exception ex)
             {
-                MessageBox.Show(ex.ToString());
+                File.AppendAllText("errores.log", DateTime.Now + Environment.NewLine + ex + Environment.NewLine + Environment.NewLine);
+                MessageBox.Show("No se pudo realizar la búsqueda. Verificá los datos ingresados.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
@@ -164,6 +176,12 @@ namespace Presentacion
 
         private void btnDetalle_Click(object sender, EventArgs e)
         {
+
+            if (dgvArticulos.CurrentRow == null)
+            {
+                MessageBox.Show("Seleccioná un artículo de la lista");
+                return;
+            }
             Articulo seleccionado = (Articulo)dgvArticulos.CurrentRow.DataBoundItem;
             frmAltaArticulo detalle = new frmAltaArticulo(seleccionado);
 
@@ -177,6 +195,12 @@ namespace Presentacion
         private void btnEliminar_Click(object sender, EventArgs e)
         {
             ArticuloNegocio negocio = new ArticuloNegocio();
+
+            if (dgvArticulos.CurrentRow == null)
+            {
+                MessageBox.Show("Seleccioná un artículo de la lista");
+                return;
+            }
             Articulo seleccionado = (Articulo)dgvArticulos.CurrentRow.DataBoundItem;
 
             try
@@ -193,7 +217,8 @@ namespace Presentacion
             }
             catch (Exception ex)
             {
-                MessageBox.Show(ex.ToString());
+                File.AppendAllText("errores.log", DateTime.Now + Environment.NewLine + ex + Environment.NewLine + Environment.NewLine);
+                MessageBox.Show("No se pudo eliminar el articulo.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
     }
